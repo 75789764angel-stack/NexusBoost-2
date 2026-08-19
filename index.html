@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b12">
+<link rel="manifest" href="manifest.json">
+    <title>Game Booster</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <header>
+            <div>
+                <h1>GAME BOOSTER</h1>
+                <p>Optimiza tu experiencia de juego</p>
+            </div>
+
+            <div class="status">
+                ● LISTO
+            </div>
+        </header>
+
+        <main>
+
+            <section class="performance-card">
+
+                <div class="circle">
+                    <span>100%</span>
+                    <small>OPTIMIZACIÓN</small>
+                </div>
+
+                <button id="boostButton">
+                    🚀 OPTIMIZAR
+                </button>
+
+                <p id="boostStatus">
+                    Presiona el botón para preparar el dispositivo.
+                </p>
+
+            </section>
+
+            <section class="stats">
+
+                <div class="stat">
+                    <span>RAM</span>
+                    <strong id="ram">--</strong>
+                </div>
+
+                <div class="stat">
+                    <span>BATERÍA</span>
+                    <strong id="battery">--</strong>
+                </div>
+
+                <div class="stat">
+                    <span>ALMACENAMIENTO</span>
+                    <strong id="storage">--</strong>
+                </div>
+
+            </section>
+
+            <section class="games">
+
+                <h2>🎮 MIS JUEGOS</h2>
+
+                <div class="game">
+                    <div class="game-icon">🎮</div>
+
+                    <div class="game-info">
+                        <strong>Mi juego</strong>
+                        <span>Listo para jugar</span>
+                    </div>
+
+                    <button class="play">
+                        JUGAR
+                    </button>
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <span>Game Booster</span>
+            <span>Versión 1.0</span>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
